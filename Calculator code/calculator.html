@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>calc</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"> 
+
+</head>
+<body data-theme="1">
+  <div class="app">
+    <header>
+      <h1 class="logo">calc</h1>
+      <div class="theme-switch">
+        <div class="theme-row">
+          <span class="theme-label">THEME</span>
+          <div class="theme-numbers">
+            <span data-theme-num="1" class="active">1</span>
+            <span data-theme-num="2">2</span>
+            <span data-theme-num="3">3</span>
+          </div>
+        </div>
+        <button class="toggle" id="themeToggle" aria-label="Switch theme">
+          <span class="toggle-dot"></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="display">
+      <span id="display">0</span>
+    </div>
+
+    <div class="keypad">
+      <button class="key" data-num="7">7</button>
+      <button class="key" data-num="8">8</button>
+      <button class="key" data-num="9">9</button>
+      <button class="key func" data-action="del">DEL</button>
+
+      <button class="key" data-num="4">4</button>
+      <button class="key" data-num="5">5</button>
+      <button class="key" data-num="6">6</button>
+      <button class="key func" data-op="+">+</button>
+
+      <button class="key" data-num="1">1</button>
+      <button class="key" data-num="2">2</button>
+      <button class="key" data-num="3">3</button>
+      <button class="key func" data-op="-">-</button>
+
+      <button class="key" data-action="decimal">.</button>
+      <button class="key" data-num="0">0</button>
+      <button class="key func" data-op="/">/</button>
+      <button class="key func" data-op="*">x</button>
+
+      <button class="key reset" data-action="reset">RESET</button>
+      <button class="key equals" data-action="equals">=</button>
+    </div>
+  </div>
+</body>
+<script src="calc.js"></script>
+
+</html>
